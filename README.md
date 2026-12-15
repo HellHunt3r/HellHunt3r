@@ -40,7 +40,7 @@ Small tools that run in the browser, for the everyday jobs where I don't want to
  
 ---
  
-<!-- Put your Karl Kraus quote back here -->
+> *„Die Lage ist hoffnungslos, aber nicht ernst."* – Karl Kraus
  
 📫 Contact: [hellhunter.dev/contact](https://hellhunter.dev/contact)
  
