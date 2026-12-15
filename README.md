@@ -1,17 +1,30 @@
-# Hey, I'm Bengo 👋
+# Hi, I'm Bengo 👋
  
-Tech nerd from Germany 🇩🇪 with a soft spot for security, self-hosting and building stuff that actually gets used at home.
-By day I hang out in a security-heavy environment, by night I write side projects that probably have better dependency hygiene than they need. 😄
+Security person from Germany. During the day I work in security. In my free time I build things I want to exist myself: threat-intel monitoring, small web tools, self-hosted stuff for home.
+ 
+🌐 **[hellhunter.dev](https://hellhunter.dev)** · about, blog and contact
+ 
+> **Currently:** building SentryWatch
  
 ---
  
-### 🛠️ What I'm tinkering with
+## What I'm building
  
-- **🛰️ SentryWatch** – my personal threat-intel monitor. A worker collects stuff, an API serves it, and a Discord bot called *Wachturm* yells at me when something's urgent (the rest lands in neat digest threads). There's also a dark NOC-style dashboard running on a Raspberry Pi, because every home needs a tiny ops room.
-- **🍝 RecipeBox** – a recipe PWA for the household: meal plans, pantry, shopping list, the works. Mainly built so nobody has to ask "what are we eating this week?" ever again.
-- **🤖 LocalMind** – a Discord bot that answers when you mention it, powered by a local LLM via Ollama. No cloud, just vibes.
-- **🎲 DM companion (idea phase)** – a small web app to help me run D&D sessions without drowning in notes.
-### 🧰 Stuff I like working with
+### 🛰️ [SentryWatch](https://sentrywatch.hellhunter.dev)
+My main project: a personal cyber threat-intelligence monitor. A worker collects items, an API serves them, and **Wachturm**, a Discord bot, posts urgent alerts right away and batches everything else into digest threads. At home it runs on a Raspberry Pi kiosk with a dark NOC-style dashboard.
+ 
+### 🧰 [Toolbox](https://tools.hellhunter.dev)
+Small tools that run in the browser, for the everyday jobs where I don't want to paste data into some random website.
+ 
+---
+ 
+## How I build
+ 
+- **Supply chain first:** pinned versions and hashed lockfiles
+- **Think like the attacker:** if I know how something gets abused, I know where to put the controls
+- **Self-hosted where it makes sense:** Docker Compose, small VMs, a Raspberry Pi or two
+ 
+**Stack:**
  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -23,15 +36,11 @@ By day I hang out in a security-heavy environment, by night I write side project
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord%20Bots-5865F2?style=flat&logo=discord&logoColor=white)
  
-### 🔐 Security corner
+**Interests:** AppSec & supply-chain security · PKI · OT security
  
-- Supply-chain paranoia is a feature: pinned versions, hashed lockfiles, and a "let that package age for a week before I trust it" rule.
-- I like understanding how attackers think. Not to become a pentester, just to know what I'm defending against. Hack The Box comes and goes in my life.
-- PKI, certificates and OT security stuff? Weirdly, I find that fun.
+---
  
-> *„Die Lage ist hoffnungslos, aber nicht ernst."* – Karl Kraus
+<!-- Put your Karl Kraus quote back here -->
  
-<!--
-Optional: GitHub stats. Replace YOUR_USERNAME and uncomment.
-![Bengo's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
--->
+📫 Contact: [hellhunter.dev/contact](https://hellhunter.dev/contact)
+ 
